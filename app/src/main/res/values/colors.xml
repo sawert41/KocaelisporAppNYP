@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kocaeli_green">#005B36</color>
+    <color name="kocaeli_green_dark">#07100D</color>
+    <color name="kocaeli_black">#0A0A0A</color>
+    <color name="kocaeli_white">#FFFFFF</color>
+    <color name="kocaeli_yellow">#FFEB3B</color>
+    <color name="glass_white">#1AFFFFFF</color>
+
+    <color name="bg_dark_green">#07100D</color>
+    <color name="card_surface">#112018</color>
+    <color name="kocaeli_primary">#005B36</color>
+    <color name="premium_gold">#D4AF37</color>
+    <color name="text_main">#FFFFFF</color>
+    <color name="text_sub">#9EACA5</color>
+    <color name="store_red">#D32F2F</color>
+</resources>
