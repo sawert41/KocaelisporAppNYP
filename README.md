@@ -1,3 +1,5 @@
+Futbol Kulübü Uygulaması(Kocaelispor)
+
 Proje Açıklaması
 Bu uygulama, Kocaelispor taraftarlarının kulübe dair güncel verilere, efsane futbolcu bilgilerine ve maç günü atmosferine erişebileceği bir mobil platformdur. Proje, Nesne Yönelimli Programlama (OOP) prensiplerini (Abstraction, Polymorphism, Interface) temel alarak geliştirilmiştir. Uygulama içerisinde gerçek zamanlı veri akışı Firebase ile sağlanmaktadır.
 
